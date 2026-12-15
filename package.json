@@ -1,0 +1,27 @@
+{
+  "name": "profile",
+  "version": "0.0.1",
+  "description": "Landing page de curriculum / portafolio",
+  "productName": "Portafolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "postinstall": "quasar prepare"
+  },
+  "engines": {
+    "node": "^30 || ^28 || ^26 || ^24 || ^22.22.0",
+    "npm": ">= 6.13.4"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.1.0",
+    "quasar": "^2.36.0",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^3.10.4",
+    "sass-embedded": "^1.109.0"
+  }
+}

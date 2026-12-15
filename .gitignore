@@ -1,0 +1,17 @@
+.DS_Store
+.thumbs.db
+node_modules
+/dist
+/.quasar
+/src-capacitor
+/src-cordova
+/quasar.config.*.temporary.compiled*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.env.local*
