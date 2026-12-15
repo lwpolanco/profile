@@ -16,7 +16,8 @@ export default defineConfig(() => {
     },
 
     devServer: {
-      open: false
+      port: 9200,
+    open: false
     },
 
     framework: {

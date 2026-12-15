@@ -10,6 +10,7 @@
           <div class="row items-center q-gutter-md text-grey-7 q-mt-md">
             <div><q-icon name="mdi-map-marker-outline" class="q-mr-xs" />{{ profile.location }}</div>
             <div><q-icon name="mdi-email-outline" class="q-mr-xs" />{{ profile.email }}</div>
+            <div v-if="profile.phone"><q-icon name="mdi-phone-outline" class="q-mr-xs" />{{ profile.phone }}</div>
           </div>
         </div>
 

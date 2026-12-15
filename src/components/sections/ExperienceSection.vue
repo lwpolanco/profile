@@ -39,6 +39,24 @@
               <div class="text-caption text-grey-6">{{ ed.period }}</div>
             </q-card-section>
           </q-card>
+
+          <div class="text-subtitle1 text-weight-medium q-mt-lg q-mb-sm">Postgrados</div>
+          <q-list dense class="q-mb-lg">
+            <q-item v-for="pg in postgrads" :key="pg" class="q-px-none">
+              <q-item-section avatar style="min-width: 32px">
+                <q-icon name="mdi-certificate-outline" color="primary" />
+              </q-item-section>
+              <q-item-section class="text-grey-7">{{ pg }}</q-item-section>
+            </q-item>
+          </q-list>
+
+          <div class="text-subtitle1 text-weight-medium q-mb-sm">
+            <q-icon name="mdi-translate" color="primary" class="q-mr-sm" />Idiomas
+          </div>
+          <div v-for="lang in languages" :key="lang.name" class="row justify-between q-mb-xs">
+            <span>{{ lang.name }}</span>
+            <span class="text-grey-7">{{ lang.level }}</span>
+          </div>
         </div>
       </div>
     </div>
@@ -46,5 +64,5 @@
 </template>
 
 <script setup>
-import { education, experience } from '@/data/profile'
+import { education, experience, languages, postgrads } from '@/data/profile'
 </script>
