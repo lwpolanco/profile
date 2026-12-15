@@ -24,10 +24,11 @@ export const profile = {
   stats: [
     { value: '10+', label: 'Años de experiencia' },
     { value: '27', label: 'Personas lideradas' },
-    { value: '97%', label: 'Disponibilidad tecnológica lograda' }
+    { value: '3', label: 'Apps propias en producción' }
   ],
   // Añade GitHub, LinkedIn, etc. con { icon: 'mdi-github', label: 'GitHub', url: 'https://github.com/tu-usuario' }
   socials: [
+    { icon: 'mdi-github', label: 'GitHub', url: 'https://github.com/lwpolanco' },
     { icon: 'mdi-email-outline', label: 'Email', url: 'mailto:polancogaray@gmail.com' }
   ]
 }
@@ -107,36 +108,42 @@ export const languages = [
 ]
 
 export const skills = [
-  { group: 'Frontend', icon: 'mdi-monitor', items: ['Vue.js', 'Quasar', 'JavaScript', 'TypeScript'] },
+  { group: 'Frontend', icon: 'mdi-monitor', items: ['Vue.js', 'Quasar', 'JavaScript', 'TypeScript', 'PWA', 'Pinia', 'Mapbox'] },
   { group: 'Backend', icon: 'mdi-server', items: ['.NET / ASP.NET Core', 'NopCommerce', 'PHP', 'Java'] },
-  { group: 'Cloud y herramientas', icon: 'mdi-cloud-outline', items: ['Azure', 'Docker', 'Mapbox', 'ERP (Asset, SAP)'] },
+  { group: 'Datos y cloud', icon: 'mdi-cloud-outline', items: ['Supabase', 'PowerSync (offline-first)', 'Azure', 'Docker', 'Vercel'] },
   { group: 'Gestión', icon: 'mdi-account-group-outline', items: ['Liderazgo de equipos', 'Inventarios', 'Presupuestos', 'Auditorías'] }
 ]
 
-// TODO: reemplaza estos ejemplos por tus proyectos reales
 export const projects = [
   {
-    title: 'Proyecto Uno',
-    description: 'Una frase sobre el problema que resuelve y tu papel en él.',
-    image: '',
-    tags: ['Vue', 'Quasar'],
-    demo: '',
+    title: 'Modo Fitness (Gymentor)',
+    description:
+      'Plataforma SaaS multi-negocio para gimnasios y salones de belleza: clientes y grupos, ' +
+      'asistencia por código QR, pagos y monedero, reservas, planes de suscripción, referidos y ' +
+      'paneles por rol (superadmin, staff, coach y cliente). Funciona sin conexión (offline-first) como PWA.',
+    image: '/projects/gymentor.jpg',
+    tags: ['Vue 3', 'Quasar', 'TypeScript', 'Supabase', 'PowerSync', 'PWA'],
+    demo: 'https://gymentor.vercel.app/',
     repo: ''
   },
   {
-    title: 'Proyecto Dos',
-    description: 'Una frase sobre el problema que resuelve y tu papel en él.',
-    image: '',
-    tags: ['NopCommerce', '.NET'],
-    demo: '',
+    title: 'Twins Towing',
+    description:
+      'Landing page para una empresa de grúas y asistencia en carretera en Houston, TX: servicios, ' +
+      'cobertura, preguntas frecuentes y llamada o SMS en un toque. PWA con contenido centralizado en un archivo de configuración.',
+    image: '/projects/twinstowing.jpg',
+    tags: ['Vue 3', 'Quasar', 'TypeScript', 'PWA', 'i18n'],
+    demo: 'https://twinstowing-nu.vercel.app/',
     repo: ''
   },
   {
-    title: 'Proyecto Tres',
-    description: 'Una frase sobre el problema que resuelve y tu papel en él.',
-    image: '',
-    tags: ['Azure', 'Docker'],
-    demo: '',
+    title: 'Iglesia Bautista Reformada del Vedado',
+    description:
+      'Sitio y app para una iglesia de La Habana: landing pública con horarios y confesión de fe, ' +
+      'inicio de sesión de miembros y gestión del orden de los cultos (adoración, oración y clase dominical).',
+    image: '/projects/ibrv1689.jpg',
+    tags: ['Vue 3', 'Quasar', 'Supabase', 'PWA'],
+    demo: 'https://vedado1689.vercel.app/#/',
     repo: ''
   }
 ]
